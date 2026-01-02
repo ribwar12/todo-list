@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI' sans-serif;
+}
+
+.container{
+    width: 100%;
+    height:100vh;
+    background: #0d256b;
+    display: flex;
+    align-items: center;
+}
+.todo-app{
+    min-height: 300px;
+    width:100%;
+    width: 540px;
+    background: #fff;
+    margin: 0px auto 60px;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+h2{
+    padding-top: 22px;
+    display: flex;
+    font-size: 25px;
+    align-items: center;
+    position: relative;
+}
+h2 img{
+    height:30px;
+    padding-left: 10px;
+    
+}
+
+#clearall{
+position: absolute;
+left: 0;
+}
+.bar{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    width:100%;
+    background-color: #edeef0;
+    border-radius: 20px;
+}
+
+#input-todo{
+  flex-grow: 1;
+  padding: 13px;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+button{
+    padding: 12px;
+    border-radius: 20px;
+    outline: none;
+    border:none;
+    background-color: #ff5945;
+    color:#edeef0;
+    cursor:pointer;
+     padding: 13px 30px;
+}
+ ul {
+    padding-right: 10px;
+    padding-top: 10px;
+    list-style: none;
+    position: relative;
+ }
+
+ ul li{
+    padding-top: 20px;
+    display: flex;
+     align-items: center;
+     user-select: none;
+     position: relative;
+ }
+
+ ul li::before{
+     content: '';
+    display: inline-block; 
+    width: 28px;
+    height:28px;
+    background: url(images/unchecked.png);
+    background-size: cover;
+    margin-left: 10px; 
+ }
+
+ ul li.checked{
+    color: #555; 
+    text-decoration: line-through;
+    user-select: none;
+
+ }
+
+ ul li.checked::before{
+    background: url(images/checked.png);
+      background-size: cover;
+      user-select: none;
+ }
+
+ ul li span{
+    display: flex;
+    position:absolute;
+    left: 5%;
+    width:25px;
+    height: 25px;
+    justify-content: center;
+    align-items: center;
+ }
+ ul li span:hover{
+    background: #c2c2c2;
+    width: 25px;
+    height:25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    
+ }
